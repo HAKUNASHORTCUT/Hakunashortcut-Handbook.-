@@ -1,4 +1,4 @@
-# Knowledge Quest
+# Hakunashortcut-Handbook.-
 
 ## Mission
 Bridge the infrastructure knowledge gap by transforming real-world observations into timeless principles that help people understand, navigate, build, and steward the systems shaping modern life.
@@ -9,9 +9,9 @@ Bridge the infrastructure knowledge gap by transforming real-world observations 
 |---|---|---|
 | `vault/` | Observation Vault | Capture. Raw observations, kept as written. |
 | `dispatches/` | HakunaShortcut | Interpret. Weekly publications built from observations. |
-| `handbook/` | Infrastructure Handbook | Distill. Principles organised as Gates 0 to 7. |
+| `handbook gates/` | Infrastructure Handbook | Distill. Principles organised as Gates 0 to 7. |
 
-Observations flow from the vault to dispatches to the handbook.
+Observations flow from the vault to dispatches to the handbook gates.
 
 ## Rules
 - Inventory before intervention. Evidence before architecture.
