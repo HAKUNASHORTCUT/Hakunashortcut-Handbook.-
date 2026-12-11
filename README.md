@@ -1,0 +1,2 @@
+# Hakunashortcut-Handbook.-
+Infrastructure library 
