@@ -7,7 +7,7 @@ Bridge the infrastructure knowledge gap by transforming real-world observations 
 
 | Folder | Asset | Role |
 |---|---|---|
-| `vault/` | Observation Vault | Capture. Raw observations, kept as written. |
+| `Vault/` | Observation Vault | Capture. Raw observations, kept as written. |
 | `Dispatches/` | HakunaShortcut | Interpret. Weekly publications built from observations. |
 | `Handbook gates/` | Infrastructure Handbook | Distill. Principles organised as Gates 0 to 7. |
 
