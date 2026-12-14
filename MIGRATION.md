@@ -4,7 +4,9 @@ Date: 11 December 2026
 
 Source: HAKUNASHORTCUT/Knowledge-quest- at commit 70a6ce8 (9 September 2026), 168 files.
 
-110 files were copied here byte for byte. Only the file names changed. 58 files stay in the archived repo.The files were later moved into Vault/, Dispatches/, Handbook Gates/,and Field Notes/.
+110 files were copied here byte for byte. Only the file names changed. 58 files stay in the archived repo.
+
+The files were later moved into Vault/, Dispatches/, and Handbook Gates.
 
 ## Gaps found
 
